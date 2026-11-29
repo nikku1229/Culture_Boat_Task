@@ -1,0 +1,261 @@
+.portfolio-section {
+  padding: 120px 40px 45px;
+  background: var(--color-light);
+  color: var(--color-dark);
+}
+
+.portfolio-header {
+  max-width: 1440px;
+  margin: 0 auto 65px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 40px;
+}
+
+.portfolio-heading {
+  margin-top: 30px;
+
+  display: flex;
+  flex-direction: column;
+
+  font-size: clamp(45px, 7vw, 90px);
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: -0.075em;
+}
+
+.portfolio-heading > span {
+  display: block;
+}
+
+.portfolio-heading > span > span {
+  color: var(--color-accent);
+}
+
+.portfolio-intro {
+  max-width: 320px;
+  margin-bottom: 5px;
+
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--color-gray);
+}
+
+.portfolio-gallery {
+  max-width: 1440px;
+  margin: auto;
+
+  columns: 3;
+  column-gap: 20px;
+}
+
+.portfolio-card {
+  position: relative;
+  display: block;
+
+  width: 100%;
+  margin-bottom: 20px;
+
+  overflow: hidden;
+  border-radius: 4px;
+
+  break-inside: avoid;
+  cursor: pointer;
+
+  background: #dedbd3;
+}
+
+.portfolio-card.tall {
+  height: 480px;
+}
+
+.portfolio-card.medium {
+  height: 340px;
+}
+
+.portfolio-card.short {
+  height: 250px;
+}
+
+.portfolio-card img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  display: block;
+
+  transition: transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.portfolio-card:hover img {
+  transform: scale(1.07);
+}
+
+.portfolio-overlay {
+  position: absolute;
+  inset: 0;
+
+  padding: 25px;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  background: linear-gradient(to top, rgba(0, 0, 0, 1), transparent 100%);
+
+  color: white;
+
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.portfolio-card:hover .portfolio-overlay {
+  opacity: 1;
+}
+
+.portfolio-overlay span {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.portfolio-overlay h3 {
+  margin-top: 8px;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.portfolio-card-arrow {
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  background: var(--color-accent);
+  color: var(--color-light);
+
+  flex-shrink: 0;
+
+  transition: transform 0.3s ease;
+}
+
+.portfolio-card:hover .portfolio-card-arrow {
+  transform: rotate(45deg);
+}
+
+.portfolio-bottom {
+  max-width: 1440px;
+  margin: 35px auto 0;
+  padding-top: 20px;
+
+  display: flex;
+  justify-content: space-between;
+
+  border-top: 1px solid rgba(23, 23, 23, 0.2);
+
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+@media (max-width: 900px) {
+  .portfolio-section {
+    padding: 90px 24px 35px;
+  }
+
+  .portfolio-gallery {
+    columns: 2;
+    column-gap: 15px;
+  }
+
+  .portfolio-card {
+    margin-bottom: 15px;
+  }
+
+  .portfolio-card.tall {
+    height: 390px;
+  }
+
+  .portfolio-card.medium {
+    height: 290px;
+  }
+
+  .portfolio-card.short {
+    height: 220px;
+  }
+
+  .portfolio-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .portfolio-section {
+    padding: 75px 18px 30px;
+  }
+
+  .portfolio-heading {
+    font-size: clamp(40px, 10vw, 50px);
+  }
+
+  .portfolio-intro {
+    font-size: 13px;
+  }
+
+  .portfolio-gallery {
+    columns: 2;
+    column-gap: 10px;
+  }
+
+  .portfolio-card {
+    margin-bottom: 10px;
+  }
+
+  .portfolio-card.tall {
+    height: 260px;
+  }
+
+  .portfolio-card.medium {
+    height: 190px;
+  }
+
+  .portfolio-card.short {
+    height: 140px;
+  }
+
+  .portfolio-overlay {
+    padding: 10px;
+    opacity: 1;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent 70%);
+  }
+
+  .portfolio-overlay span {
+    font-size: 8px;
+  }
+
+  .portfolio-overlay h3 {
+    font-size: 13px;
+  }
+
+  .portfolio-card-arrow {
+    width: 28px;
+    height: 28px;
+  }
+
+  .portfolio-card-arrow svg {
+    width: 15px;
+  }
+
+  .portfolio-bottom {
+    font-size: 8px;
+    letter-spacing: 0.5px;
+    gap: 10px;
+  }
+}

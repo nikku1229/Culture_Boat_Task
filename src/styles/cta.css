@@ -1,0 +1,130 @@
+.cta-section {
+  background: var(--color-accent);
+  color: var(--color-light);
+  padding: 120px 40px 40px;
+  overflow: hidden;
+}
+
+.cta-container {
+  max-width: 1440px;
+  margin: auto;
+}
+
+.cta-eyebrow {
+  display: inline-block;
+  color: var(--color-light);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 35px;
+}
+
+.cta-heading {
+  font-size: clamp(65px, 11vw, 150px);
+  font-weight: 800;
+  line-height: 0.88;
+  letter-spacing: -0.085em;
+}
+
+.cta-heading span {
+  color: var(--color-accent-2);
+}
+
+.cta-bottom {
+  margin-top: 65px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 30px;
+}
+
+.cta-bottom p {
+  max-width: 280px;
+  color: var(--color-light);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.cta-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 30px;
+  padding: 12px 12px 12px 25px;
+  background: var(--color-light);
+  color: var(--color-dark);
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  transition: background 0.3s ease;
+}
+
+.cta-arrow {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--color-dark);
+  color: var(--color-light);
+  transition: transform 0.3s ease;
+}
+
+.cta-button:hover {
+  background: var(--color-dark);
+  color: var(--color-light);
+}
+
+.cta-button:hover .cta-arrow {
+  color: var(--color-dark);
+  background: var(--color-light);
+  transform: rotate(45deg);
+}
+
+@media (max-width: 768px) {
+  .cta-section {
+    padding: 90px 24px 20px;
+  }
+
+  .cta-bottom {
+    margin-top: 45px;
+  }
+
+  .cta-heading {
+    font-size: clamp(60px, 12vw, 90px);
+  }
+}
+
+@media (max-width: 480px) {
+  .cta-section {
+    padding: 75px 18px 20px;
+  }
+
+  .cta-eyebrow {
+    font-size: 9px;
+    margin-bottom: 28px;
+  }
+
+  .cta-heading {
+    font-size: clamp(48px, 12vw, 62px);
+  }
+
+  .cta-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+    margin-top: 35px;
+  }
+
+  .cta-bottom p {
+    font-size: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cta-button,
+  .cta-arrow {
+    transition: none;
+  }
+}
